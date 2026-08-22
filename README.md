@@ -1,3 +1,6 @@
+# Ожидайте новую, полностью переработанную и улучшенную версию в будущем. / Expect a new, completely revised and improved version in the future.
+
+
 # Jlivef — Release Notes / Update 27.04.2026
 
 *add new external dumper /27.04*
